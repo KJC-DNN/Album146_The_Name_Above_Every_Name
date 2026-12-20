@@ -8,11 +8,17 @@ Seven songs of naming-only intercession and declaration. Consecration of every t
 
 # Track List:
 Song 01 — The Machines Belong to Jesus
+
 Song 02 — Time Is Healed
+
 Song 03 — You Were Never Cancelled by Heaven
+
 Song 04 — The Story Is Finished
+
 Song 05 — The Age of the Lamb Has Begun
+
 Song 06 — Veil of Clarity
+
 Song 07 — It Is Written, It Is Finished
 
 # Published
